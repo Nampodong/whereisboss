@@ -1,0 +1,38 @@
+html, body #root{
+  height: 100%;
+  margin:0;
+  padding:0;
+  overflow: hidden;
+}
+
+.App{
+  background-color: #ffff;
+  height:100vh;
+}
+
+.popover.blurred {
+  filter: blur(3px);
+  pointer-events: none; /* 선택 불가 처리 (선택 사항) */
+}
+
+.blur-background {
+  filter: blur(4px);
+  pointer-events: none;  /* 클릭 방지 */
+  transition: filter 0.3s ease;
+}
+
+@keyframes pulseShadow {
+  0% {
+    box-shadow: 0 0 0px rgba(0, 123, 255, 0.8);
+  }
+  50% {
+    box-shadow: 0 0 20px rgba(0, 123, 255, 0.8);
+  }
+  100% {
+    box-shadow: 0 0 0px rgba(0, 123, 255, 0.8);
+  }
+}
+
+.highlight-btn {
+  animation: pulseShadow 1.5s infinite;
+}

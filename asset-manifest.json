@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/whereisboss/static/css/main.0c337c39.css",
+    "main.js": "/whereisboss/static/js/main.0038b06b.js",
+    "static/js/453.0e4c81ef.chunk.js": "/whereisboss/static/js/453.0e4c81ef.chunk.js",
+    "index.html": "/whereisboss/index.html",
+    "main.0c337c39.css.map": "/whereisboss/static/css/main.0c337c39.css.map",
+    "main.0038b06b.js.map": "/whereisboss/static/js/main.0038b06b.js.map",
+    "453.0e4c81ef.chunk.js.map": "/whereisboss/static/js/453.0e4c81ef.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.0c337c39.css",
+    "static/js/main.0038b06b.js"
+  ]
+}
